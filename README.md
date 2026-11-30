@@ -14,9 +14,9 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 163.1 kB Used in GitHub's Storage 
+> 📦 164.1 kB Used in GitHub's Storage 
  > 
-> 🏆 2,606 Contributions in the Year 2026
+> 🏆 2,616 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -40,19 +40,20 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 2 hrs 30 mins       █████████████████████████   98.11 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Markdown                 6 hrs 14 mins       █████████████████████████   98.55 % 
+Text                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-Cursor                   2 hrs 27 mins       ████████████████████████░   96.14 % 
-Obsidian                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
-Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Cursor                   5 hrs 34 mins       ██████████████████████░░░   88.18 % 
+Cursor Agent             39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+Obsidian                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 💻 Operating System: 
-Windows                  2 hrs 33 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 29/11/2026 05:45:44 UTC
+ Last Updated on 30/11/2026 06:21:55 UTC
 <!--END_SECTION:waka-->
