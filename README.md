@@ -16,7 +16,7 @@
 
 > 📦 164.1 kB Used in GitHub's Storage 
  > 
-> 🏆 2,652 Contributions in the Year 2026
+> 🏆 2,655 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -40,20 +40,20 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 5 hrs 30 mins       █████████████████████████   98.49 % 
-Text                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Markdown                 7 hrs               ████████████████████████░   94.61 % 
+Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+Lua                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-Cursor                   4 hrs 53 mins       ██████████████████████░░░   87.40 % 
-Cursor Agent             38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
-Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Cursor                   6 hrs 41 mins       ███████████████████████░░   90.30 % 
+Cursor Agent             43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
 
 💻 Operating System: 
-Windows                  5 hrs 35 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 04/12/2026 13:02:37 UTC
+ Last Updated on 05/12/2026 06:10:16 UTC
 <!--END_SECTION:waka-->
