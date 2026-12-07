@@ -14,9 +14,9 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 164.2 kB Used in GitHub's Storage 
+> 📦 164.3 kB Used in GitHub's Storage 
  > 
-> 🏆 2,668 Contributions in the Year 2026
+> 🏆 2,675 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -24,13 +24,13 @@
  > 
 > 🔑 20 Private Repositories 
  > 
-**I'm an Early 🐤** 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                242 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-🌆 Daytime                839 commits         ██████████░░░░░░░░░░░░░░░   38.90 % 
-🌃 Evening                791 commits         █████████░░░░░░░░░░░░░░░░   36.67 % 
-🌙 Night                  285 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+🌞 Morning                82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+🌆 Daytime                259 commits         █████████░░░░░░░░░░░░░░░░   35.38 % 
+🌃 Evening                326 commits         ███████████░░░░░░░░░░░░░░   44.54 % 
+🌙 Night                  65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
 ```
 
 
@@ -40,20 +40,20 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 7 hrs 1 min         ███████████████████████░░   91.28 % 
-Text                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
-Lua                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Markdown                 4 hrs 8 mins        █████████████████████░░░░   85.84 % 
+Text                     17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
+Other                    12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
+Lua                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Image (png)              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-Cursor                   6 hrs 21 mins       █████████████████████░░░░   82.71 % 
-Cursor Agent             1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+Cursor                   3 hrs 43 mins       ███████████████████░░░░░░   77.12 % 
+Cursor Agent             1 hr 6 mins         ██████░░░░░░░░░░░░░░░░░░░   22.88 % 
 
 💻 Operating System: 
-Windows                  7 hrs 41 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 06/12/2026 05:56:51 UTC
+ Last Updated on 07/12/2026 06:24:01 UTC
 <!--END_SECTION:waka-->
