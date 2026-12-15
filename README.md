@@ -40,20 +40,20 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 4 hrs 47 mins       ███████████████████░░░░░░   74.73 % 
-Text                     27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Python                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
-Lua                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+Markdown                 4 hrs 56 mins       ████████████████████░░░░░   81.36 % 
+Python                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+Text                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
+Lua                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 🔥 Editors: 
-Cursor                   3 hrs 52 mins       ███████████████░░░░░░░░░░   60.56 % 
-Cursor Agent             2 hrs 31 mins       ██████████░░░░░░░░░░░░░░░   39.44 % 
+Cursor                   3 hrs 34 mins       ███████████████░░░░░░░░░░   58.72 % 
+Cursor Agent             2 hrs 30 mins       ██████████░░░░░░░░░░░░░░░   41.28 % 
 
 💻 Operating System: 
-Windows                  6 hrs 24 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 14/12/2026 12:37:33 UTC
+ Last Updated on 15/12/2026 18:29:14 UTC
 <!--END_SECTION:waka-->
