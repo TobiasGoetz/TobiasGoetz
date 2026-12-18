@@ -16,7 +16,7 @@
 
 > 📦 163.7 kB Used in GitHub's Storage 
  > 
-> 🏆 2,704 Contributions in the Year 2026
+> 🏆 2,713 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -24,36 +24,6 @@
  > 
 > 🔑 20 Private Repositories 
  > 
-**I'm a Night 🦉** 
 
-```text
-🌞 Morning                146 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
-🌆 Daytime                492 commits         █████████░░░░░░░░░░░░░░░░   37.41 % 
-🌃 Evening                512 commits         ██████████░░░░░░░░░░░░░░░   38.94 % 
-🌙 Night                  165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Berlin
-
-💬 Programming Languages: 
-Markdown                 3 hrs 14 mins       ████████████████████░░░░░   78.77 % 
-Text                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-Lua                      19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-PowerShell               6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
-Python                   3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
-
-🔥 Editors: 
-Cursor                   2 hrs 47 mins       █████████████████░░░░░░░░   67.82 % 
-Cursor Agent             1 hr 19 mins        ████████░░░░░░░░░░░░░░░░░   32.18 % 
-
-💻 Operating System: 
-Windows                  4 hrs 7 mins        █████████████████████████   100.00 % 
-```
-
-
- Last Updated on 17/12/2026 04:46:58 UTC
+ Last Updated on 18/12/2026 04:03:30 UTC
 <!--END_SECTION:waka-->
