@@ -24,6 +24,37 @@
  > 
 > 🔑 20 Private Repositories 
  > 
+**I'm a Night 🦉** 
 
- Last Updated on 18/12/2026 04:03:30 UTC
+```text
+🌞 Morning                114 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+🌆 Daytime                375 commits         █████████░░░░░░░░░░░░░░░░   36.55 % 
+🌃 Evening                422 commits         ██████████░░░░░░░░░░░░░░░   41.13 % 
+🌙 Night                  115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/Berlin
+
+💬 Programming Languages: 
+Markdown                 3 hrs 35 mins       █████████████████░░░░░░░░   69.01 % 
+YAML                     29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
+Other                    22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+Lua                      19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+Text                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+
+🔥 Editors: 
+Cursor                   3 hrs 33 mins       █████████████████░░░░░░░░   68.34 % 
+Cursor Agent             1 hr 27 mins        ███████░░░░░░░░░░░░░░░░░░   28.04 % 
+Obsidian                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+
+💻 Operating System: 
+Windows                  5 hrs 11 mins       █████████████████████████   100.00 % 
+```
+
+
+ Last Updated on 19/12/2026 03:59:41 UTC
 <!--END_SECTION:waka-->
