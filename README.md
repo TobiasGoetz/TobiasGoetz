@@ -14,9 +14,9 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 163.8 kB Used in GitHub's Storage 
+> 📦 163.9 kB Used in GitHub's Storage 
  > 
-> 🏆 2,723 Contributions in the Year 2026
+> 🏆 2,724 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -27,10 +27,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-🌆 Daytime                383 commits         █████████░░░░░░░░░░░░░░░░   36.69 % 
-🌃 Evening                424 commits         ██████████░░░░░░░░░░░░░░░   40.61 % 
-🌙 Night                  115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
+🌞 Morning                154 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+🌆 Daytime                499 commits         █████████░░░░░░░░░░░░░░░░   37.38 % 
+🌃 Evening                517 commits         ██████████░░░░░░░░░░░░░░░   38.73 % 
+🌙 Night                  165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
 ```
 
 
@@ -40,21 +40,21 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 1 hr 48 mins        ██████████████░░░░░░░░░░░   54.55 % 
-YAML                     29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Other                    22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
-Lua                      19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-Text                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+Markdown                 2 hrs 40 mins       █████████████████░░░░░░░░   67.05 % 
+YAML                     29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+Other                    21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
+Text                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+Lua                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
 
 🔥 Editors: 
-Cursor                   2 hrs 36 mins       ████████████████████░░░░░   78.38 % 
-Cursor Agent             31 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-Obsidian                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+Cursor                   3 hrs 13 mins       ████████████████████░░░░░   80.86 % 
+Cursor Agent             34 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
+Obsidian                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
 
 💻 Operating System: 
-Windows                  3 hrs 19 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 20/12/2026 03:47:49 UTC
+ Last Updated on 21/12/2026 04:07:05 UTC
 <!--END_SECTION:waka-->
