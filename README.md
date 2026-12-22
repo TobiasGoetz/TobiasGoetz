@@ -40,21 +40,21 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 2 hrs 40 mins       █████████████████░░░░░░░░   67.05 % 
-YAML                     29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
-Other                    21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
-Text                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
-Lua                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Markdown                 1 hr 32 mins        ██████████████░░░░░░░░░░░   54.57 % 
+YAML                     27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+Other                    20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Text                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+Lua                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
 
 🔥 Editors: 
-Cursor                   3 hrs 13 mins       ████████████████████░░░░░   80.86 % 
-Cursor Agent             34 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Obsidian                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+Cursor                   2 hrs 20 mins       █████████████████████░░░░   83.09 % 
+Cursor Agent             28 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
+Obsidian                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 💻 Operating System: 
-Windows                  3 hrs 59 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 21/12/2026 04:07:05 UTC
+ Last Updated on 22/12/2026 05:42:26 UTC
 <!--END_SECTION:waka-->
