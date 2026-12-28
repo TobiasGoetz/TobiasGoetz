@@ -40,21 +40,15 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-Markdown                 51 mins             █████████████████████░░░░   84.65 % 
-Lua                      6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
-Image (png)              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Cursor                   58 mins             ████████████████████████░   95.41 % 
-Cursor Agent             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
-Obsidian                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Obsidian                 0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 1 min          █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 27/12/2026 04:30:47 UTC
+ Last Updated on 28/12/2026 04:56:13 UTC
 <!--END_SECTION:waka-->
