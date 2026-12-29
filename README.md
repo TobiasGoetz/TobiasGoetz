@@ -14,9 +14,9 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 164.0 kB Used in GitHub's Storage 
+> 📦 164.1 kB Used in GitHub's Storage 
  > 
-> 🏆 2,730 Contributions in the Year 2026
+> 🏆 2,743 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -27,10 +27,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                146 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
-🌆 Daytime                491 commits         █████████░░░░░░░░░░░░░░░░   37.28 % 
-🌃 Evening                515 commits         ██████████░░░░░░░░░░░░░░░   39.10 % 
-🌙 Night                  165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+🌞 Morning                82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
+🌆 Daytime                259 commits         █████████░░░░░░░░░░░░░░░░   35.19 % 
+🌃 Evening                330 commits         ███████████░░░░░░░░░░░░░░   44.84 % 
+🌙 Night                  65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
 ```
 
 
@@ -40,15 +40,21 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+YAML                     1 hr 10 mins        ████████████░░░░░░░░░░░░░   49.05 % 
+Markdown                 56 mins             ██████████░░░░░░░░░░░░░░░   39.41 % 
+Image (png)              6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+Text                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
 
 🔥 Editors: 
-Obsidian                 0 secs              █████████████████████████   100.00 % 
+Cursor                   1 hr 55 mins        ████████████████████░░░░░   80.61 % 
+Cursor Agent             27 mins             █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
+Obsidian                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      2 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 28/12/2026 04:56:13 UTC
+ Last Updated on 29/12/2026 06:02:45 UTC
 <!--END_SECTION:waka-->
