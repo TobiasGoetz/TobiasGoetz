@@ -14,9 +14,9 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 164.1 kB Used in GitHub's Storage 
+> 📦 164.2 kB Used in GitHub's Storage 
  > 
-> 🏆 2,754 Contributions in the Year 2026
+> 🏆 2,763 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -40,21 +40,21 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-YAML                     2 hrs 49 mins       █████████████░░░░░░░░░░░░   51.37 % 
-Markdown                 1 hr 37 mins        ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-Text                     27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-Image (png)              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
-Other                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
+YAML                     4 hrs 9 mins        █████████████░░░░░░░░░░░░   50.21 % 
+Markdown                 2 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   27.47 % 
+Text                     1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
+Image (png)              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+Other                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
 
 🔥 Editors: 
-Cursor                   4 hrs 42 mins       █████████████████████░░░░   85.89 % 
-Cursor Agent             42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+Cursor                   7 hrs 23 mins       ██████████████████████░░░   89.31 % 
+Cursor Agent             49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 💻 Operating System: 
-Mac                      5 hrs 29 mins       █████████████████████████   100.00 % 
+Mac                      8 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 30/12/2026 05:04:17 UTC
+ Last Updated on 31/12/2026 05:08:36 UTC
 <!--END_SECTION:waka-->
