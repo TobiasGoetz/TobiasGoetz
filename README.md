@@ -16,7 +16,7 @@
 
 > 📦 164.2 kB Used in GitHub's Storage 
  > 
-> 🏆 2,763 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -27,10 +27,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-🌆 Daytime                259 commits         █████████░░░░░░░░░░░░░░░░   35.19 % 
-🌃 Evening                330 commits         ███████████░░░░░░░░░░░░░░   44.84 % 
-🌙 Night                  65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+🌞 Morning                146 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+🌆 Daytime                497 commits         █████████░░░░░░░░░░░░░░░░   37.45 % 
+🌃 Evening                519 commits         ██████████░░░░░░░░░░░░░░░   39.11 % 
+🌙 Night                  165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
 ```
 
 
@@ -40,21 +40,21 @@
 🕑︎ Time Zone: Europe/Berlin
 
 💬 Programming Languages: 
-YAML                     4 hrs 9 mins        █████████████░░░░░░░░░░░░   50.21 % 
-Markdown                 2 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   27.47 % 
-Text                     1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-Image (png)              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
-Other                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+YAML                     4 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   39.38 % 
+Markdown                 3 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   32.02 % 
+Text                     2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
+Image (png)              21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+Other                    13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Cursor                   7 hrs 23 mins       ██████████████████████░░░   89.31 % 
-Cursor Agent             49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+Cursor                   10 hrs 41 mins      ███████████████████████░░   91.02 % 
+Cursor Agent             59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Mac                      8 hrs 16 mins       █████████████████████████   100.00 % 
+Mac                      11 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 31/12/2026 05:08:36 UTC
+ Last Updated on 01/01/2027 05:32:42 UTC
 <!--END_SECTION:waka-->
